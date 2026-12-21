@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Cotygodniowy przegląd badań AI, 21 grudnia 2026 | Michał Zadarnowski</title>
+        <meta
+            name="description"
+            content="Pięć prac o prognozowaniu pożarów, zespołach agentów, dynamice sieci neuronowych, narzędziach naukowych i emisjach CO₂."
+        />
+        <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="../assets/site.css" />
+        <link rel="stylesheet" href="../assets/field-notes.css" />
+    </head>
+    <body>
+        <main class="page article-page">
+            <article class="reading-article">
+                <header>
+                    <nav class="article-nav" aria-label="Nawigacja po serii">
+                        <a href="./#ai-roundup">Wszystkie wydania</a>
+                    </nav>
+                    <h1>Cotygodniowy przegląd badań AI</h1>
+                    <p class="publication-date"><time datetime="2026-12-21">21 grudnia 2026</time></p>
+                </header>
+                <div class="article-body field-note">
+                    <p>
+                        Trzy artykuły recenzowane i dwa preprinty. Daty oznaczają publikację online
+                        w czasopiśmie albo zgłoszenie pierwszej wersji do arXiv.
+                    </p>
+
+                    <h2 lang="en">FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires</h2>
+                    <p>
+                        <time datetime="2026-12-18">18 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.31316">Rekord arXiv:2612.31316</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> FireWatch łączy obserwacje satelitarne i prognozy pogody,
+                        by oszacować, kiedy w danym miejscu może pojawić się pierwsza satelitarna detekcja
+                        aktywnego pożaru. Na danych z lat pominiętych w treningu w kanadyjskim benchmarku
+                        pole pod krzywą precyzja–czułość dla fragmentów mapy wyniosło 0,659 wobec 0,575
+                        dla modelu odniesienia.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Mieszkańcy mogliby porównywać ryzyko w kilku
+                        kolejnych dniach na jednej mapie. Programiści mogą sprawdzać jakość prognoz osobno
+                        dla każdego horyzontu czasowego. Agent monitorujący teren mógłby wskazać dyspozytorowi
+                        miejsca wymagające sprawdzenia.
+                    </p>
+
+                    <h2 lang="en">Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</h2>
+                    <p>
+                        <time datetime="2026-12-18">18 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.31265">Rekord arXiv:2612.31265</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> W testach zespołów liczących do ośmiu agentów programistycznych
+                        równoległa praca często dawała konkurencyjne wersje tych samych plików. W badanej
+                        konfiguracji reguły określające, kto odpowiada za daną część zadania i kiedy
+                        zakończyć pracę, obniżyły zużycie tokenów o ponad jedną trzecią przy zachowaniu wyników.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownik asystenta kodowania mógłby dostać
+                        jeden scalony wynik. Programiści mogą mierzyć koszt całego zespołu wraz z kosztem
+                        scalania zmian. Agent mógłby przejąć weryfikację cudzego rozwiązania, gdy jego
+                        część zadania jest skończona.
+                    </p>
+
+                    <h2 lang="en">Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse</h2>
+                    <p>
+                        <time datetime="2026-12-18">18 grudnia 2026</time> ·
+                        Artykuł recenzowany w <cite lang="en">Nature Communications</cite> ·
+                        <a href="https://www.nature.com/articles/s41467-026-79645-9">Artykuł (DOI 10.1038/s41467-026-79645-9)</a> ·
+                        <a href="https://arxiv.org/abs/2507.08527">Wcześniejszy preprint (arXiv:2507.08527)</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Autorzy zbadali, jak sygnał rozchodzi się w sieciach neuronowych.
+                        W ich eksperymentach utrzymywanie sieci blisko granicy między wygasaniem a narastaniem
+                        zaburzeń przyspieszało trening i poprawiało trafność. Ograniczało również spadek jakości
+                        przy dalszej nauce i przy treningu na danych generowanych przez modele.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownicy mogliby odczuć mniej regresji
+                        po aktualizacjach modeli. Programiści mogą badać dynamikę sieci obok wyników na zbiorze
+                        testowym. Agent uczący się kolejnych zadań mógłby przed przyjęciem aktualizacji
+                        sprawdzać, czy nadal radzi sobie z poprzednimi.
+                    </p>
+
+                    <h2 lang="en">Cumulative agentic skill creation through autonomous development and evolution</h2>
+                    <p>
+                        <time datetime="2026-12-16">16 grudnia 2026</time> ·
+                        Artykuł recenzowany w <cite lang="en">Nature Machine Intelligence</cite> ·
+                        <a href="https://www.nature.com/articles/s42256-026-01350-5">Artykuł (DOI 10.1038/s42256-026-01350-5)</a> ·
+                        <a href="https://arxiv.org/abs/2512.23880">Wcześniejszy preprint (arXiv:2512.23880)</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> CASCADE zapisuje wypracowane metody jako wykonywalne procedury.
+                        W teście 116 zadań z materiałoznawstwa i chemii CASCADE z GPT-5 wykonał poprawnie
+                        94,5% zadań bez korzystania z pamięci. Przy włączonej pamięci GPT-4.1-mini
+                        osiągnął 96,6% zamiast 72,8%, korzystając z procedur zgromadzonych przez GPT-5.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownik mógłby ponownie uruchomić
+                        przygotowaną wcześniej analizę. Programiści mogą zapisywać i testować takie
+                        procedury jako osobne narzędzia. Agent mógłby użyć sprawdzonej procedury przy
+                        podobnym zadaniu i przekazać ją innemu modelowi.
+                    </p>
+
+                    <h2 lang="en">Artificial intelligence drives divergent emission futures</h2>
+                    <p>
+                        <time datetime="2026-12-16">16 grudnia 2026</time> ·
+                        Artykuł recenzowany w <cite lang="en">Nature Climate Change</cite> ·
+                        <a href="https://www.nature.com/articles/s41558-026-02793-9">Artykuł (DOI 10.1038/s41558-026-02793-9)</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> W scenariuszach opartych na ocenach ekspertów łączne światowe
+                        emisje CO₂ z energetyki i procesów przemysłowych w latach 2025–2040 wypadały od
+                        1,4% poniżej do 11% powyżej wariantu bazowego nieuwzględniającego wpływu AI.
+                        Rozpiętość wynikała z założeń o rozwoju AI, źródłach energii i polityce klimatycznej.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownik porównujący usługi AI mógłby
+                        korzystać z danych o zużyciu energii i sposobie jej wytwarzania. Programiści mogą
+                        zestawiać koszt obliczeń z korzyściami uzyskanymi w danym procesie. Agent planujący
+                        pracę wsadową mógłby uwzględniać emisyjność prądu przy wyborze czasu wykonania.
+                    </p>
+                </div>
+            </article>
+        </main>
+    </body>
+</html>
