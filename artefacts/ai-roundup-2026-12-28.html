@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Cotygodniowy przegląd badań AI, 28 grudnia 2026 | Michał Zadarnowski</title>
+        <meta
+            name="description"
+            content="Pięć prac o geometrii obrazu na żywo, sterowaniu robotami, agentach badawczych, fikcyjnych cytowaniach i prognozowaniu wyników treningu."
+        />
+        <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+        <link rel="stylesheet" href="../assets/site.css" />
+        <link rel="stylesheet" href="../assets/field-notes.css" />
+    </head>
+    <body>
+        <main class="page article-page">
+            <article class="reading-article">
+                <header>
+                    <nav class="article-nav" aria-label="Nawigacja po serii">
+                        <a href="./#ai-roundup">Wszystkie wydania</a>
+                    </nav>
+                    <h1>Cotygodniowy przegląd badań AI</h1>
+                    <p class="publication-date"><time datetime="2026-12-28">28 grudnia 2026</time></p>
+                </header>
+                <div class="article-body field-note">
+                    <p>
+                        Jeden artykuł recenzowany i cztery preprinty. Daty oznaczają publikację
+                        online w czasopiśmie albo zgłoszenie pierwszej wersji do arXiv.
+                    </p>
+
+                    <h2 lang="en">One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</h2>
+                    <p>
+                        <time datetime="2026-12-24">24 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.41456">Rekord arXiv:2612.41456</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Uspace odczytuje z napływających klatek głębię
+                        i położenie kamery. Ten sam model odpowiada na pytania o układ sceny
+                        i decyduje, kiedy pokazać odpowiedź. W teście Stream3D-Bench poprawnie
+                        wybierał moment odpowiedzi w 96,1% przypadków.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownik mógłby zapytać kamerę,
+                        gdzie leży przedmiot, jeszcze w trakcie nagrania. Programiści mogą
+                        oddzielnie mierzyć trafność odpowiedzi i trafność wyboru jej momentu.
+                        Agent analizujący obraz mógłby poczekać na ujęcie, które odsłania
+                        zasłonięty obiekt.
+                    </p>
+
+                    <h2 lang="en">Motion World Models for Robot Control</h2>
+                    <p>
+                        <time datetime="2026-12-24">24 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.41448">Rekord arXiv:2612.41448</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Model przewiduje przyszły obraz, ruch pikseli
+                        i względną głębię, a z tych przewidywań wyznacza ruch robota. Ramieniem
+                        sterowanym tą metodą umieszczono w koszyku 33 z 50 zabawkowych owoców,
+                        wobec 17 przy modelu przewidującym sam obraz. Próby na sprzęcie objęły
+                        trzy zadania i dwa roboty.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Roboty obsługujące stanowiska
+                        mogłyby lepiej radzić sobie z przedmiotami ułożonymi w zmienny sposób.
+                        Programiści mogą mierzyć, ile daje przewidywanie ruchu i głębi przy
+                        tych samych demonstracjach. Agent sterujący robotem mógłby aktualizować
+                        plan po kolejnych obserwacjach.
+                    </p>
+
+                    <h2 lang="en">Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</h2>
+                    <p>
+                        <time datetime="2026-12-24">24 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.41435">Rekord arXiv:2612.41435</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Ramulus zachowuje twierdzenia, dowody częściowe
+                        i ich powiązania między sesjami agentów. Autorzy przedstawili dwa
+                        sprawdzone przez siebie dowody wyniku dla otwartego od blisko 40 lat
+                        problemu. Chodzi o to, jak bardzo droga po krawędziach triangulacji
+                        Delaunaya może wydłużyć się względem odcinka między punktami.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Czytelnik mógłby śledzić,
+                        na których sprawdzonych twierdzeniach opiera się wynik. Programiści
+                        mogą zapisywać stan długiego zadania poza rozmową z modelem. Kolejny
+                        agent mógłby podjąć pracę od zweryfikowanego kroku.
+                    </p>
+
+                    <h2 lang="en">Large language model use distorts the scientific record with hallucinated citations</h2>
+                    <p>
+                        <time datetime="2026-12-23">23 grudnia 2026</time> ·
+                        Artykuł recenzowany w <cite lang="en">Nature</cite> ·
+                        <a href="https://www.nature.com/articles/s41586-026-11457-9">Artykuł (DOI 10.1038/s41586-026-11457-9)</a> ·
+                        <a href="https://arxiv.org/abs/2605.07723">Wcześniejszy preprint (arXiv:2605.07723)</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Na podstawie czterech zbiorów publikacji autorzy
+                        oszacowali, że w 2025 r. pojawiło się w nich ponad 100 tys. odwołań
+                        do nieistniejących prac. Takie cytowania częściej występowały w tekstach
+                        z cechami pisania wspomaganego przez modele językowe. Część przetrwała
+                        recenzję, a sam związek statystyczny nie wskazuje autora konkretnego błędu.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Czytelnik może otworzyć prace,
+                        od których zależy wniosek. Programiści mogą sprawdzać zgodność tytułów
+                        i autorów z rekordami bibliograficznymi. Agent badawczy mógłby sprawdzić
+                        również, czy istniejące źródło potwierdza przypisane mu twierdzenie.
+                    </p>
+
+                    <h2 lang="en">End-to-End Scaling Ladders via Item-Response Scaling Laws</h2>
+                    <p>
+                        <time datetime="2026-12-22">22 grudnia 2026</time> · Preprint, brak potwierdzenia recenzji ·
+                        <a href="https://arxiv.org/abs/2612.36051">Rekord arXiv:2612.36051</a>
+                    </p>
+                    <p>
+                        <strong>Wynik.</strong> Autorzy trenowali 16 modeli w pięciu rozmiarach,
+                        od 470 mln do 8 mld parametrów. Szacowali ich umiejętności na podstawie
+                        odpowiedzi na poszczególne pytania z 15 testów. W prognozach dla modeli
+                        pominiętych przy dopasowaniu średni błąd bezwzględny był 1,7–2,5 raza
+                        mniejszy niż w porównywanej metodzie opartej na przewidywaniu tekstu.
+                    </p>
+                    <p>
+                        <strong>Możliwe zastosowania.</strong> Użytkownicy mogliby zyskać modele
+                        dostrojone do ich zadań przy niższych kosztach treningu. Programiści
+                        mogą porównać metody dostrajania w mniejszej skali przed większym
+                        treningiem. Agent prowadzący eksperymenty mógłby używać prognoz do
+                        ustalania kolejności prób, a wyniki potwierdzać pomiarem.
+                    </p>
+                </div>
+            </article>
+        </main>
+    </body>
+</html>
